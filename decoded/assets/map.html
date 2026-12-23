@@ -32,8 +32,38 @@ html,body,#map{height:100%;margin:0;background:#1a252b;color:#eaf5f3;font:14px s
 <body>
 <div id="map" aria-label="OpenStreetMap map"></div>
 <div id="status"><span id="map-message" role="status">Loading map…</span> <button id="retry-map" type="button" hidden>Retry</button></div>
+<style>
+body{overflow:hidden}
+canvas#roads{position:absolute;top:0;left:0;touch-action:none;width:100%;height:100%}
+#actions,#cue,#sheet,#credit{position:absolute;z-index:1100;left:11px}
+#actions{bottom:24px;display:flex;gap:5px}
+button,input{font:600 14px system-ui;color:#f4fffe;background:#1a303bf5;border:1px solid #496069;border-radius:13px;min-height:44px;padding:0 12px}
+button:active{background:#28695e}
+#find,#go{background:#67e1cb;color:#10242a}
+#credit{bottom:5px;font-size:10px;background:#152733de;padding:1px 5px;border-radius:4px}
+#cue{top:65px;right:68px;background:#10252df5;color:#81f1de;padding:9px;border-radius:12px;font-weight:bold}
+#sheet{top:64px;right:65px;bottom:5px;background:#11222bf7;padding:9px;overflow:auto;border-radius:14px}
+#sheet div{display:flex;gap:5px;margin-bottom:6px;flex-wrap:wrap}
+#query{min-width:60px;width:40%;flex:1;font-size:16px}
+#results button{width:100%;text-align:left}
+#sheet small{display:block;color:#a8c0c8;padding:4px}
+[hidden]{display:none!important}
+</style>
+<canvas id="roads"></canvas>
+<div id="credit">© OpenStreetMap contributors · ODbL</div>
+<div id="actions"><button id="find">Where to?</button><button id="mode"></button><button id="stop" hidden>End</button></div>
+<div id="cue" hidden></div>
+<section id="sheet" hidden>
+<div><input id="query" placeholder="Street or postcode" autocomplete="off"><button id="close">Done</button></div>
+<div id="results"></div>
+<div><button id="go">Google Maps ↗</button><button id="audio"></button></div>
+<small>Island routes are experimental. Check signs and restrictions. Enter a destination while parked.</small>
+<div><button id="auto"></button><button id="delay"></button></div>
+<small>Enable notification access and select Plexamp in Trinity. Enabling autoplay requests playback now.</small>
+</section>
 <script src="leaflet.js"></script>
 <script src="maplibre-gl.js"></script>
 <script src="map.js"></script>
+<script src="island.js"></script><script src="drive.js"></script>
 </body>
 </html>

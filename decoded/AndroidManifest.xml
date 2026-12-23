@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="app.avenue.drive" platformBuildVersionCode="35" platformBuildVersionName="15">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="app.avenue.trinityv2" platformBuildVersionCode="35" platformBuildVersionName="15">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
@@ -8,6 +8,8 @@
     <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
     <uses-permission android:name="app.vela.trinitytest.permission.READ_ACTIVE_ROUTE"/>
     <queries>
+        <package android:name="tv.plex.labs.plexamp"/>
+        <intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>
         <provider android:authorities="app.vela.trinitytest.active-route"/>
         <intent>
             <action android:name="android.media.browse.MediaBrowserService"/>
@@ -21,8 +23,8 @@
             <data android:scheme="geo"/>
         </intent>
     </queries>
-    <application android:allowBackup="false" android:hardwareAccelerated="true" android:icon="@drawable/avenue" android:label="Trinity Auto" android:theme="@style/AvenueTheme">
-        <activity android:exported="true" android:launchMode="singleTask" android:name=".DashboardActivity">
+    <application android:allowBackup="false" android:hardwareAccelerated="true" android:icon="@drawable/avenue" android:label="Trinity Auto 2 Test" android:theme="@style/AvenueTheme">
+        <activity android:exported="true" android:launchMode="singleTask" android:name="app.avenue.drive.DashboardActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -33,7 +35,7 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-        <service android:exported="true" android:label="Trinity Auto media controls" android:name=".MediaAccess" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+        <service android:exported="true" android:label="Trinity Auto 2 Test media controls" android:name="app.avenue.drive.MediaAccess" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService"/>
             </intent-filter>

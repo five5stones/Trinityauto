@@ -1,0 +1,4 @@
+Island map and routing database (island.js) © OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+Available under the Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Derived from Geofabrik's Isle of Wight extract. The complete machine-readable derived database is bundled in assets/island.js in this APK (ZIP format).

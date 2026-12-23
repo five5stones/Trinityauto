@@ -1,4 +1,4 @@
-(function () {
+window.startOnline=function () {
   var mapElement = document.getElementById('map');
   var status = document.getElementById('status');
   var message = document.getElementById('map-message');
@@ -126,7 +126,7 @@
     if (following) {
       var zoom = centered ? map.getZoom() : 15;
       if (raster) map.setView(where, zoom, { animate: false });
-      else map.jumpTo({ center: where, zoom: zoom });
+      else map.jumpTo({ center: where, zoom: zoom, pitch:window.tilt||0,bearing:window.course||0 });
       centered = true;
     }
   }
@@ -161,7 +161,7 @@
 
   function stopFollowing() { following = false; }
 
-  window.avenueMap = {
+  window.onlineMap = {
     setVisible: function (shown) {
       visible = shown;
       if (shown && rasterTiles) retryMap();
@@ -296,4 +296,4 @@
     });
     fallbackTimer = setTimeout(useRaster, 12000);
   } catch (error) { useRaster(); }
-}());
+};

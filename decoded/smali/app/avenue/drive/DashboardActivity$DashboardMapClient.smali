@@ -201,6 +201,14 @@
 
     .line 1400
     :cond_2
+    const-string p2, "/island.js"
+    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result p2
+    if-nez p2, :cond_4
+    const-string p2, "/drive.js"
+    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result p2
+    if-nez p2, :cond_4
     const-string p2, "/map.js"
 
     invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z

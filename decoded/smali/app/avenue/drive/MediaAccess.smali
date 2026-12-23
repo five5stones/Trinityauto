@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static final CHANGED:Ljava/lang/String; = "app.avenue.drive.MEDIA_ACCESS_CHANGED"
+.field public static final CHANGED:Ljava/lang/String; = "app.avenue.trinityv2.MEDIA_ACCESS_CHANGED"
 
 .field private static connected:Lapp/avenue/drive/MediaAccess;
 
@@ -41,7 +41,7 @@
     .line 98
     new-instance v0, Landroid/content/Intent;
 
-    const-string v1, "app.avenue.drive.MEDIA_ACCESS_CHANGED"
+    const-string v1, "app.avenue.trinityv2.MEDIA_ACCESS_CHANGED"
 
     invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 

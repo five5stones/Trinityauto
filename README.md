@@ -1,3 +1,7 @@
+# [Trinity Auto 2.0 test build and instructions](v2/README.md)
+
+Use the v2 build script on this branch. The following notes describe the original recovery.
+
 # Trinity Auto 1.6-test (7)
 Recovered from the Route Test APK. Package app.avenue.drive, minimum Android API 24, target 34.
 

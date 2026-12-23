@@ -788,7 +788,7 @@
 
     move-result v1
 
-    const/high16 v2, 0x40a00000    # 5.0f
+    const/high16 v2, 0x41600000    # 5.0f
 
     invoke-direct {p0, v2}, Lapp/avenue/drive/DashboardActivity;->dp(F)I
 
@@ -821,7 +821,7 @@
     goto :goto_2
 
     :cond_2
-    const/16 v1, 0x3a
+    const/16 v1, 0x32
 
     :goto_2
     const/4 v9, -0x1
@@ -1340,6 +1340,8 @@
     move-result-object v0
 
     invoke-virtual {v0, v1}, Landroid/webkit/WebSettings;->setJavaScriptEnabled(Z)V
+    iget-object v0, p0, Lapp/avenue/drive/DashboardActivity;->webMap:Landroid/webkit/WebView;
+    invoke-static {p0, v0}, Lapp/avenue/drive/Drive;->attach(Landroid/app/Activity;Landroid/webkit/WebView;)V
 
     .line 283
     iget-object v0, p0, Lapp/avenue/drive/DashboardActivity;->webMap:Landroid/webkit/WebView;
@@ -1364,7 +1366,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v2, " TrinityAuto/1.6 (app.avenue.drive)"
+    const-string v2, " TrinityAuto/2.0 (app.avenue.trinityv2)"
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1421,7 +1423,6 @@
 
     invoke-direct {v3, v0}, Lapp/avenue/drive/DashboardActivity$$ExternalSyntheticLambda30;-><init>(Landroid/view/GestureDetector;)V
 
-    invoke-virtual {v2, v3}, Landroid/webkit/WebView;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
     .line 300
     iget-object v0, p0, Lapp/avenue/drive/DashboardActivity;->mapPanel:Landroid/widget/FrameLayout;
@@ -2274,7 +2275,7 @@
     .line 480
     iget-object v0, v6, Lapp/avenue/drive/DashboardActivity;->seek:Landroid/widget/SeekBar;
 
-    const/high16 v1, 0x40000000    # 2.0f
+    const/high16 v1, 0x41800000    # 2.0f
 
     invoke-direct {v6, v1}, Lapp/avenue/drive/DashboardActivity;->dp(F)I
 
@@ -8299,6 +8300,13 @@
 
 .method private transport(Ljava/lang/String;)V
     .locals 4
+    const-string v0, "play"
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v0
+    if-eqz v0, :drive_skip
+    const/4 v0, 0x4
+    invoke-static {p0, v0}, Lapp/avenue/drive/Drive;->event(Landroid/app/Activity;I)V
+    :drive_skip
 
     .line 1274
     iget-object v0, p0, Lapp/avenue/drive/DashboardActivity;->player:Lapp/avenue/drive/PlayerConnection;
@@ -10120,7 +10128,7 @@
     .line 181
     new-instance p1, Landroid/content/IntentFilter;
 
-    const-string v0, "app.avenue.drive.MEDIA_ACCESS_CHANGED"
+    const-string v0, "app.avenue.trinityv2.MEDIA_ACCESS_CHANGED"
 
     invoke-direct {p1, v0}, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
 
@@ -10151,6 +10159,8 @@
 
 .method protected onDestroy()V
     .locals 2
+    const/4 v0, 0x3
+    invoke-static {p0, v0}, Lapp/avenue/drive/Drive;->event(Landroid/app/Activity;I)V
 
     .line 219
     iget-object v0, p0, Lapp/avenue/drive/DashboardActivity;->accessChanged:Landroid/content/BroadcastReceiver;
@@ -10281,6 +10291,8 @@
 
 .method protected onPause()V
     .locals 4
+    const/4 v0, 0x2
+    invoke-static {p0, v0}, Lapp/avenue/drive/Drive;->event(Landroid/app/Activity;I)V
 
     const/4 v0, 0x0
 
@@ -10438,6 +10450,8 @@
 
     .line 197
     invoke-direct {p0}, Lapp/avenue/drive/DashboardActivity;->startLocation()V
+    const/4 v0, 0x1
+    invoke-static {p0, v0}, Lapp/avenue/drive/Drive;->event(Landroid/app/Activity;I)V
 
     .line 198
     iget-object v0, p0, Lapp/avenue/drive/DashboardActivity;->handler:Landroid/os/Handler;
