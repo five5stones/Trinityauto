@@ -1,0 +1,8 @@
+decoded/build/
+decoded/dist/
+*.jks
+*.keystore
+*.pem
+*.key
+local.properties
+.env

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AvenueTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorBackground">#ff1b252b</item>
+        <item name="android:windowBackground">#ff101519</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorControlHighlight">#3394e5d6</item>
+        <item name="android:colorAccent">#ff94e5d6</item>
+        <item name="android:navigationBarColor">#ff101519</item>
+    </style>
+</resources>

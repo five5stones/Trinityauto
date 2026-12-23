@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="maplibre-gl.css">
+<link rel="stylesheet" href="leaflet.css">
+<style>
+html,body,#map{height:100%;margin:0;background:#1a252b;color:#eaf5f3;font:14px system-ui,sans-serif}
+#map{position:absolute;top:0;right:0;bottom:0;left:0}
+#status{z-index:1000}
+.leaflet-tile-pane{filter:invert(90%) hue-rotate(172deg) saturate(0.7) brightness(0.88)}
+.leaflet-container .leaflet-control-attribution{background:#111b22e8;color:#d0ddde;margin:0 0 7px 8px;border-radius:6px;padding:2px 5px;font-size:10px}
+.leaflet-control-attribution a{color:#dcf0ed}
+.leaflet-control-attribution svg{display:none}
+#status{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);background:#142027eb;
+  padding:0 6px 0 10px;border:1px solid #34464e;border-radius:12px;text-align:center;
+  white-space:nowrap;font-size:12px;line-height:34px;pointer-events:none}
+#retry-map{min-height:42px;padding:0 9px;border:0;border-radius:9px;background:#243c47;
+  color:#eaf5f3;font:inherit;pointer-events:auto}
+#retry-map[hidden]{display:none}
+.pin{width:14px;height:14px;border:3px solid #eefdf9;background:#55d7c8;border-radius:50%;
+  box-shadow:0 0 0 7px #55d7c840,0 2px 8px #0009}
+.pin.stale{background:#768990;box-shadow:0 0 0 7px #76899040}
+.maplibregl-ctrl-bottom-left{left:8px;bottom:7px}
+.maplibregl-ctrl.maplibregl-ctrl-attrib{background:#111b22e8;color:#d0ddde;padding:3px 6px;border-radius:6px;
+  font-size:10px;line-height:14px}
+.maplibregl-ctrl-attrib a{color:#dcf0ed}
+.maplibregl-ctrl-attrib-button{filter:invert(1)}
+</style>
+</head>
+<body>
+<div id="map" aria-label="OpenStreetMap map"></div>
+<div id="status"><span id="map-message" role="status">Loading map…</span> <button id="retry-map" type="button" hidden>Retry</button></div>
+<script src="leaflet.js"></script>
+<script src="maplibre-gl.js"></script>
+<script src="map.js"></script>
+</body>
+</html>

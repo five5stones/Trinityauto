@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="drawable" name="avenue" id="0x7f010000" />
+    <public type="drawable" name="trinity_wheels" id="0x7f010001" />
+    <public type="style" name="AvenueTheme" id="0x7f020000" />
+</resources>

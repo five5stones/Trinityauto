@@ -1,0 +1,41 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: sZxIFJDvLZkFdJutZKqU4ksu7EUO14SvHF9hCZYaweo=
+
+Name: assets/Leaflet-LICENSE.txt
+SHA-256-Digest: U+jcJYYgFOQyR0HKGPvjYR4R1C72n1n4bqjFOJZH1Ms=
+
+Name: assets/MapLibre-LICENSE.txt
+SHA-256-Digest: 7l/AWgZ36vaWAdLH2w2ezWzCfDq8HQczvJ7TRwfPjvI=
+
+Name: assets/leaflet.css
+SHA-256-Digest: p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=
+
+Name: assets/leaflet.js
+SHA-256-Digest: 20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=
+
+Name: assets/map.html
+SHA-256-Digest: /vxTOZ8lx9enVPxzawS2QYXzBiRE5AXE+adWEYBrIIg=
+
+Name: assets/map.js
+SHA-256-Digest: PMEvNrkuzDpml09P75UJ9lGRT2OpSa2q+aj8LToVyyk=
+
+Name: assets/maplibre-gl.css
+SHA-256-Digest: V2sIX92Uh6ZaGSFTKMHghsB85b9toJtmazgG09AI2uk=
+
+Name: assets/maplibre-gl.js
+SHA-256-Digest: vpYzxNhw4m+zfxz+XFp3GBZnEUAD6hYgeseFDY2ordE=
+
+Name: classes.dex
+SHA-256-Digest: 5gXHiNOkU+ZEBmnT+Ksyo9p3erx3RTpZeEe8bL4fC9E=
+
+Name: res/drawable-nodpi-v4/trinity_wheels.png
+SHA-256-Digest: z+oB/sjh+JqMiXUCPMsqCNwHjGNt6sYGgtva3tcB8CA=
+
+Name: res/drawable/avenue.xml
+SHA-256-Digest: 2mDjeB/nB/lMYsLIQ5jKVquRHIdRzFMXTxWkLAlkI7k=
+
+Name: resources.arsc
+SHA-256-Digest: +SHRxeEykndLITMZ88QSnIu5PP/AhJdw/3yRmFkf+bs=
+
